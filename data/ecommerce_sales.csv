@@ -1,0 +1,1001 @@
+date,order_id,product,category,region,segment,quantity,discount,sales,profit
+2025-07-03,10001,Backpack,Accessories,North,Corporate,2,0,110,66
+2025-09-02,10002,Keyboard,Electronics,North,Corporate,1,0.05,61.75,36.75
+2025-04-18,10003,Running Shoes,Sports,West,Consumer,1,0,95,60
+2025-04-19,10004,Keyboard,Electronics,West,Consumer,1,0,65,40
+2025-09-10,10005,Office Chair,Furniture,West,Consumer,1,0.05,171.0,116.0
+2025-10-18,10006,Water Bottle,Home,South,Consumer,1,0.1,22.5,13.5
+2025-11-12,10007,Keyboard,Electronics,North,Student,5,0.05,308.75,183.75
+2025-01-16,10008,Smartphone,Electronics,West,Corporate,5,0.05,1995.0,1645.0
+2025-08-10,10009,Coffee Maker,Home,South,Consumer,5,0.1,540.0,330.0
+2025-10-17,10010,Office Chair,Furniture,West,Corporate,1,0.1,162.0,107.0
+2025-10-04,10011,Coffee Maker,Home,West,Consumer,3,0,360,234
+2025-08-02,10012,Backpack,Accessories,North,Student,2,0.15,93.5,49.5
+2025-06-20,10013,Keyboard,Electronics,West,Student,3,0.1,175.5,100.5
+2025-02-16,10014,Coffee Maker,Home,North,Consumer,1,0.1,108.0,66.0
+2025-11-10,10015,Desk,Furniture,West,Student,5,0.15,935.0,635.0
+2025-08-06,10016,Backpack,Accessories,North,Corporate,1,0.1,49.5,27.5
+2025-05-24,10017,Laptop,Electronics,South,Corporate,2,0.05,1235.0,1055.0
+2025-02-15,10018,Running Shoes,Sports,West,Student,4,0.05,361.0,221.0
+2025-07-23,10019,Desk,Furniture,West,Corporate,2,0.1,396.0,276.0
+2025-03-06,10020,Running Shoes,Sports,South,Consumer,2,0,190,120
+2025-08-09,10021,Office Chair,Furniture,East,Consumer,1,0.05,171.0,116.0
+2025-09-20,10022,Headphones,Electronics,East,Consumer,4,0.1,288.0,168.0
+2025-11-15,10023,Water Bottle,Home,West,Corporate,5,0,125,80
+2025-02-21,10024,Running Shoes,Sports,West,Consumer,4,0.15,323.0,183.0
+2025-04-06,10025,Office Chair,Furniture,North,Corporate,1,0.15,153.0,98.0
+2025-02-19,10026,Keyboard,Electronics,South,Student,1,0,65,40
+2025-10-03,10027,Smartphone,Electronics,South,Student,3,0,1260,1050
+2025-11-12,10028,Running Shoes,Sports,East,Corporate,2,0.1,171.0,101.0
+2025-08-16,10029,Smartphone,Electronics,West,Corporate,1,0.15,357.0,287.0
+2025-02-24,10030,Smartphone,Electronics,East,Corporate,2,0.1,756.0,616.0
+2025-01-17,10031,Headphones,Electronics,East,Consumer,5,0.05,380.0,230.0
+2025-09-21,10032,Water Bottle,Home,North,Student,1,0.1,22.5,13.5
+2025-06-12,10033,Desk,Furniture,South,Student,5,0.05,1045.0,745.0
+2025-06-20,10034,Water Bottle,Home,South,Consumer,5,0.05,118.75,73.75
+2025-04-12,10035,Running Shoes,Sports,North,Consumer,2,0.15,161.5,91.5
+2025-05-23,10036,Desk,Furniture,East,Corporate,4,0.05,836.0,596.0
+2025-02-04,10037,Backpack,Accessories,South,Corporate,3,0.05,156.75,90.75
+2025-04-20,10038,Office Chair,Furniture,North,Corporate,3,0.15,459.0,294.0
+2025-11-13,10039,Backpack,Accessories,South,Corporate,1,0,55,33
+2025-11-03,10040,Headphones,Electronics,West,Corporate,4,0.1,288.0,168.0
+2025-12-06,10041,Running Shoes,Sports,South,Consumer,1,0.05,90.25,55.25
+2025-08-20,10042,Headphones,Electronics,West,Student,5,0.05,380.0,230.0
+2025-09-01,10043,Backpack,Accessories,North,Student,2,0.05,104.5,60.5
+2025-12-14,10044,Smartphone,Electronics,South,Consumer,5,0.05,1995.0,1645.0
+2025-04-17,10045,Laptop,Electronics,South,Student,3,0.1,1755.0,1485.0
+2025-09-27,10046,Backpack,Accessories,South,Consumer,3,0.15,140.25,74.25
+2025-11-27,10047,Backpack,Accessories,South,Student,4,0.15,187.0,99.0
+2025-09-28,10048,Headphones,Electronics,West,Consumer,5,0,400,250
+2025-03-05,10049,Keyboard,Electronics,West,Student,1,0.05,61.75,36.75
+2025-01-22,10050,Smartphone,Electronics,West,Consumer,5,0.1,1890.0,1540.0
+2025-04-09,10051,Water Bottle,Home,North,Consumer,1,0.05,23.75,14.75
+2025-09-25,10052,Water Bottle,Home,North,Corporate,4,0,100,64
+2025-09-23,10053,Backpack,Accessories,East,Corporate,5,0.05,261.25,151.25
+2025-08-23,10054,Water Bottle,Home,East,Student,5,0.05,118.75,73.75
+2025-03-04,10055,Office Chair,Furniture,West,Corporate,4,0.15,612.0,392.0
+2025-11-14,10056,Backpack,Accessories,North,Consumer,1,0.05,52.25,30.25
+2025-03-05,10057,Desk,Furniture,East,Consumer,1,0.1,198.0,138.0
+2025-12-13,10058,Coffee Maker,Home,West,Consumer,2,0,240,156
+2025-12-17,10059,Office Chair,Furniture,West,Corporate,2,0.15,306.0,196.0
+2025-06-03,10060,Running Shoes,Sports,East,Consumer,2,0.1,171.0,101.0
+2025-08-23,10061,Backpack,Accessories,North,Corporate,5,0.15,233.75,123.75
+2025-10-17,10062,Backpack,Accessories,North,Consumer,5,0.1,247.5,137.5
+2025-02-09,10063,Office Chair,Furniture,North,Consumer,1,0.1,162.0,107.0
+2025-07-13,10064,Desk,Furniture,South,Student,2,0.1,396.0,276.0
+2025-08-03,10065,Water Bottle,Home,East,Consumer,5,0.1,112.5,67.5
+2025-02-01,10066,Headphones,Electronics,North,Corporate,4,0.1,288.0,168.0
+2025-04-09,10067,Smartphone,Electronics,North,Corporate,5,0,2100,1750
+2025-09-09,10068,Laptop,Electronics,South,Consumer,3,0.15,1657.5,1387.5
+2025-02-09,10069,Water Bottle,Home,North,Consumer,2,0.05,47.5,29.5
+2025-11-17,10070,Office Chair,Furniture,South,Corporate,3,0.1,486.0,321.0
+2025-11-09,10071,Coffee Maker,Home,East,Consumer,5,0.05,570.0,360.0
+2025-01-24,10072,Desk,Furniture,South,Student,1,0,220,160
+2025-08-22,10073,Coffee Maker,Home,West,Student,2,0,240,156
+2025-07-23,10074,Coffee Maker,Home,South,Consumer,5,0.1,540.0,330.0
+2025-12-13,10075,Backpack,Accessories,East,Consumer,2,0.05,104.5,60.5
+2025-02-14,10076,Headphones,Electronics,South,Consumer,1,0.1,72.0,42.0
+2025-09-20,10077,Smartphone,Electronics,South,Student,4,0.1,1512.0,1232.0
+2025-08-06,10078,Desk,Furniture,East,Corporate,1,0.05,209.0,149.0
+2025-06-18,10079,Laptop,Electronics,East,Consumer,3,0.1,1755.0,1485.0
+2025-04-06,10080,Laptop,Electronics,North,Corporate,3,0.1,1755.0,1485.0
+2025-08-17,10081,Running Shoes,Sports,South,Consumer,1,0.1,85.5,50.5
+2025-02-27,10082,Water Bottle,Home,North,Consumer,1,0.1,22.5,13.5
+2025-01-01,10083,Running Shoes,Sports,East,Corporate,5,0.15,403.75,228.75
+2025-10-22,10084,Office Chair,Furniture,West,Corporate,1,0.05,171.0,116.0
+2025-05-02,10085,Coffee Maker,Home,West,Student,2,0.05,228.0,144.0
+2025-09-27,10086,Water Bottle,Home,South,Consumer,2,0,50,32
+2025-03-04,10087,Laptop,Electronics,West,Corporate,1,0.1,585.0,495.0
+2025-11-21,10088,Water Bottle,Home,South,Corporate,1,0,25,16
+2025-08-24,10089,Desk,Furniture,North,Student,1,0,220,160
+2025-12-09,10090,Water Bottle,Home,North,Corporate,1,0.15,21.25,12.25
+2025-04-16,10091,Office Chair,Furniture,West,Consumer,2,0.15,306.0,196.0
+2025-01-03,10092,Coffee Maker,Home,South,Corporate,3,0.05,342.0,216.0
+2025-10-01,10093,Desk,Furniture,West,Consumer,3,0.05,627.0,447.0
+2025-11-23,10094,Coffee Maker,Home,South,Student,3,0,360,234
+2025-12-15,10095,Coffee Maker,Home,West,Corporate,3,0.1,324.0,198.0
+2025-04-03,10096,Smartphone,Electronics,West,Consumer,5,0.1,1890.0,1540.0
+2025-02-09,10097,Desk,Furniture,West,Consumer,4,0.15,748.0,508.0
+2025-10-05,10098,Office Chair,Furniture,East,Corporate,1,0,180,125
+2025-11-04,10099,Headphones,Electronics,East,Consumer,5,0.1,360.0,210.0
+2025-07-06,10100,Coffee Maker,Home,North,Corporate,4,0,480,312
+2025-05-14,10101,Coffee Maker,Home,East,Corporate,4,0.05,456.0,288.0
+2025-06-11,10102,Backpack,Accessories,East,Corporate,1,0,55,33
+2025-12-24,10103,Smartphone,Electronics,East,Corporate,2,0,840,700
+2025-07-28,10104,Backpack,Accessories,North,Corporate,1,0.15,46.75,24.75
+2025-01-04,10105,Running Shoes,Sports,North,Student,3,0.1,256.5,151.5
+2025-04-14,10106,Desk,Furniture,East,Consumer,2,0.1,396.0,276.0
+2025-01-18,10107,Backpack,Accessories,South,Student,4,0.15,187.0,99.0
+2025-12-15,10108,Smartphone,Electronics,South,Student,1,0.15,357.0,287.0
+2025-01-06,10109,Desk,Furniture,West,Corporate,4,0.05,836.0,596.0
+2025-05-24,10110,Backpack,Accessories,East,Corporate,3,0.1,148.5,82.5
+2025-08-04,10111,Office Chair,Furniture,South,Student,3,0.15,459.0,294.0
+2025-04-18,10112,Headphones,Electronics,South,Corporate,1,0.15,68.0,38.0
+2025-07-18,10113,Backpack,Accessories,South,Consumer,4,0.05,209.0,121.0
+2025-06-11,10114,Smartphone,Electronics,South,Corporate,2,0,840,700
+2025-04-24,10115,Desk,Furniture,West,Corporate,5,0,1100,800
+2025-04-09,10116,Running Shoes,Sports,East,Consumer,5,0.15,403.75,228.75
+2025-10-05,10117,Coffee Maker,Home,South,Consumer,3,0.1,324.0,198.0
+2025-07-21,10118,Desk,Furniture,West,Corporate,2,0.15,374.0,254.0
+2025-03-14,10119,Desk,Furniture,West,Student,1,0,220,160
+2025-02-27,10120,Coffee Maker,Home,West,Corporate,1,0.15,102.0,60.0
+2025-04-05,10121,Office Chair,Furniture,North,Student,1,0.05,171.0,116.0
+2025-09-01,10122,Coffee Maker,Home,South,Consumer,1,0,120,78
+2025-11-05,10123,Keyboard,Electronics,East,Student,1,0.1,58.5,33.5
+2025-02-10,10124,Running Shoes,Sports,South,Corporate,1,0,95,60
+2025-10-01,10125,Desk,Furniture,East,Corporate,2,0,440,320
+2025-11-16,10126,Desk,Furniture,South,Student,3,0.05,627.0,447.0
+2025-07-02,10127,Office Chair,Furniture,North,Consumer,1,0.1,162.0,107.0
+2025-02-08,10128,Coffee Maker,Home,West,Corporate,4,0.1,432.0,264.0
+2025-01-23,10129,Office Chair,Furniture,West,Corporate,4,0.1,648.0,428.0
+2025-01-24,10130,Running Shoes,Sports,North,Consumer,2,0.1,171.0,101.0
+2025-05-08,10131,Coffee Maker,Home,West,Consumer,2,0.05,228.0,144.0
+2025-02-20,10132,Desk,Furniture,South,Consumer,3,0.15,561.0,381.0
+2025-11-20,10133,Coffee Maker,Home,South,Corporate,4,0,480,312
+2025-01-14,10134,Laptop,Electronics,North,Student,2,0.05,1235.0,1055.0
+2025-07-23,10135,Laptop,Electronics,East,Student,2,0.15,1105.0,925.0
+2025-03-07,10136,Smartphone,Electronics,South,Student,1,0.1,378.0,308.0
+2025-01-22,10137,Water Bottle,Home,West,Corporate,4,0.1,90.0,54.0
+2025-03-01,10138,Backpack,Accessories,North,Corporate,4,0,220,132
+2025-07-18,10139,Smartphone,Electronics,South,Corporate,3,0,1260,1050
+2025-07-02,10140,Backpack,Accessories,West,Consumer,3,0,165,99
+2025-08-11,10141,Backpack,Accessories,East,Student,5,0.05,261.25,151.25
+2025-11-08,10142,Coffee Maker,Home,West,Consumer,1,0.15,102.0,60.0
+2025-08-26,10143,Running Shoes,Sports,North,Corporate,1,0,95,60
+2025-10-12,10144,Office Chair,Furniture,East,Corporate,1,0.1,162.0,107.0
+2025-05-09,10145,Keyboard,Electronics,East,Consumer,1,0.1,58.5,33.5
+2025-01-04,10146,Keyboard,Electronics,West,Student,1,0.05,61.75,36.75
+2025-05-27,10147,Coffee Maker,Home,West,Consumer,4,0.15,408.0,240.0
+2025-01-27,10148,Coffee Maker,Home,South,Student,2,0.1,216.0,132.0
+2025-06-12,10149,Office Chair,Furniture,North,Student,3,0.15,459.0,294.0
+2025-03-14,10150,Office Chair,Furniture,North,Student,4,0.05,684.0,464.0
+2025-09-06,10151,Laptop,Electronics,West,Consumer,4,0.1,2340.0,1980.0
+2025-10-07,10152,Smartphone,Electronics,North,Corporate,3,0,1260,1050
+2025-03-05,10153,Coffee Maker,Home,West,Corporate,4,0.05,456.0,288.0
+2025-12-25,10154,Keyboard,Electronics,East,Corporate,2,0,130,80
+2025-05-09,10155,Desk,Furniture,East,Consumer,5,0.1,990.0,690.0
+2025-03-08,10156,Coffee Maker,Home,South,Corporate,2,0.05,228.0,144.0
+2025-06-13,10157,Keyboard,Electronics,East,Consumer,2,0,130,80
+2025-04-21,10158,Water Bottle,Home,West,Consumer,5,0,125,80
+2025-08-27,10159,Smartphone,Electronics,West,Corporate,1,0.05,399.0,329.0
+2025-04-02,10160,Laptop,Electronics,South,Student,3,0,1950,1680
+2025-02-17,10161,Keyboard,Electronics,South,Corporate,2,0.1,117.0,67.0
+2025-11-04,10162,Keyboard,Electronics,East,Consumer,3,0,195,120
+2025-06-02,10163,Laptop,Electronics,South,Corporate,3,0.05,1852.5,1582.5
+2025-12-27,10164,Laptop,Electronics,North,Corporate,5,0.05,3087.5,2637.5
+2025-03-03,10165,Running Shoes,Sports,South,Consumer,3,0.1,256.5,151.5
+2025-08-14,10166,Coffee Maker,Home,North,Corporate,5,0,600,390
+2025-11-21,10167,Water Bottle,Home,South,Corporate,2,0,50,32
+2025-05-14,10168,Desk,Furniture,North,Corporate,4,0.1,792.0,552.0
+2025-07-01,10169,Keyboard,Electronics,East,Student,3,0.15,165.75,90.75
+2025-12-07,10170,Office Chair,Furniture,North,Corporate,4,0.15,612.0,392.0
+2025-02-13,10171,Headphones,Electronics,East,Corporate,4,0,320,200
+2025-01-18,10172,Headphones,Electronics,South,Student,2,0,160,100
+2025-10-24,10173,Running Shoes,Sports,South,Consumer,1,0.1,85.5,50.5
+2025-03-03,10174,Backpack,Accessories,North,Corporate,3,0.05,156.75,90.75
+2025-05-27,10175,Coffee Maker,Home,North,Corporate,2,0.05,228.0,144.0
+2025-10-03,10176,Backpack,Accessories,South,Student,1,0.15,46.75,24.75
+2025-07-27,10177,Office Chair,Furniture,West,Consumer,5,0.05,855.0,580.0
+2025-01-17,10178,Keyboard,Electronics,South,Corporate,2,0.15,110.5,60.5
+2025-03-24,10179,Backpack,Accessories,South,Consumer,1,0.05,52.25,30.25
+2025-11-04,10180,Water Bottle,Home,West,Student,1,0.1,22.5,13.5
+2025-11-21,10181,Coffee Maker,Home,West,Corporate,5,0.1,540.0,330.0
+2025-07-22,10182,Keyboard,Electronics,East,Corporate,2,0.15,110.5,60.5
+2025-03-01,10183,Water Bottle,Home,West,Corporate,4,0,100,64
+2025-10-27,10184,Office Chair,Furniture,South,Corporate,4,0.15,612.0,392.0
+2025-02-12,10185,Running Shoes,Sports,West,Corporate,1,0.05,90.25,55.25
+2025-09-02,10186,Smartphone,Electronics,South,Consumer,4,0,1680,1400
+2025-02-25,10187,Backpack,Accessories,West,Student,5,0,275,165
+2025-02-07,10188,Headphones,Electronics,South,Corporate,1,0,80,50
+2025-11-03,10189,Desk,Furniture,East,Student,2,0.05,418.0,298.0
+2025-06-27,10190,Desk,Furniture,West,Consumer,2,0.1,396.0,276.0
+2025-08-19,10191,Desk,Furniture,East,Student,5,0.05,1045.0,745.0
+2025-06-02,10192,Water Bottle,Home,South,Consumer,2,0.1,45.0,27.0
+2025-11-22,10193,Running Shoes,Sports,East,Corporate,2,0.1,171.0,101.0
+2025-02-21,10194,Headphones,Electronics,East,Corporate,3,0,240,150
+2025-10-09,10195,Water Bottle,Home,West,Student,5,0,125,80
+2025-07-19,10196,Backpack,Accessories,South,Corporate,3,0.1,148.5,82.5
+2025-08-06,10197,Backpack,Accessories,North,Corporate,1,0.05,52.25,30.25
+2025-05-24,10198,Water Bottle,Home,North,Student,3,0.1,67.5,40.5
+2025-03-20,10199,Laptop,Electronics,West,Corporate,2,0.1,1170.0,990.0
+2025-01-16,10200,Water Bottle,Home,South,Student,3,0.05,71.25,44.25
+2025-01-19,10201,Laptop,Electronics,East,Corporate,1,0,650,560
+2025-06-14,10202,Smartphone,Electronics,East,Student,5,0.05,1995.0,1645.0
+2025-06-06,10203,Headphones,Electronics,South,Consumer,2,0.15,136.0,76.0
+2025-08-03,10204,Office Chair,Furniture,South,Student,2,0,360,250
+2025-05-02,10205,Desk,Furniture,East,Student,4,0,880,640
+2025-10-08,10206,Keyboard,Electronics,South,Consumer,4,0.15,221.0,121.0
+2025-09-13,10207,Laptop,Electronics,South,Consumer,1,0,650,560
+2025-02-20,10208,Headphones,Electronics,South,Consumer,1,0,80,50
+2025-09-27,10209,Running Shoes,Sports,South,Student,2,0.15,161.5,91.5
+2025-05-24,10210,Desk,Furniture,West,Student,1,0,220,160
+2025-07-24,10211,Water Bottle,Home,West,Consumer,1,0.15,21.25,12.25
+2025-04-09,10212,Coffee Maker,Home,South,Student,2,0,240,156
+2025-06-23,10213,Laptop,Electronics,North,Corporate,1,0.1,585.0,495.0
+2025-11-10,10214,Water Bottle,Home,South,Consumer,4,0.1,90.0,54.0
+2025-03-08,10215,Water Bottle,Home,South,Consumer,1,0.1,22.5,13.5
+2025-07-20,10216,Backpack,Accessories,South,Corporate,2,0.1,99.0,55.0
+2025-08-28,10217,Water Bottle,Home,North,Corporate,4,0,100,64
+2025-05-13,10218,Office Chair,Furniture,North,Student,5,0.05,855.0,580.0
+2025-01-04,10219,Headphones,Electronics,North,Student,2,0,160,100
+2025-03-01,10220,Headphones,Electronics,North,Consumer,3,0,240,150
+2025-12-03,10221,Laptop,Electronics,East,Consumer,1,0,650,560
+2025-12-04,10222,Water Bottle,Home,South,Consumer,1,0.15,21.25,12.25
+2025-01-28,10223,Office Chair,Furniture,North,Student,1,0,180,125
+2025-02-04,10224,Desk,Furniture,South,Corporate,4,0.05,836.0,596.0
+2025-07-01,10225,Backpack,Accessories,East,Corporate,3,0.1,148.5,82.5
+2025-12-11,10226,Desk,Furniture,West,Corporate,1,0.1,198.0,138.0
+2025-07-14,10227,Keyboard,Electronics,North,Corporate,1,0,65,40
+2025-09-23,10228,Coffee Maker,Home,North,Student,1,0.05,114.0,72.0
+2025-07-17,10229,Desk,Furniture,South,Corporate,2,0,440,320
+2025-06-04,10230,Laptop,Electronics,West,Student,1,0.15,552.5,462.5
+2025-10-27,10231,Headphones,Electronics,East,Student,4,0.1,288.0,168.0
+2025-04-16,10232,Headphones,Electronics,South,Consumer,3,0.05,228.0,138.0
+2025-12-21,10233,Smartphone,Electronics,East,Corporate,4,0,1680,1400
+2025-07-14,10234,Smartphone,Electronics,North,Corporate,4,0,1680,1400
+2025-05-18,10235,Office Chair,Furniture,South,Corporate,3,0.15,459.0,294.0
+2025-03-12,10236,Office Chair,Furniture,East,Student,4,0,720,500
+2025-11-06,10237,Headphones,Electronics,West,Corporate,4,0.1,288.0,168.0
+2025-04-11,10238,Desk,Furniture,West,Student,5,0.05,1045.0,745.0
+2025-04-10,10239,Office Chair,Furniture,South,Student,5,0.1,810.0,535.0
+2025-12-20,10240,Headphones,Electronics,East,Consumer,2,0.1,144.0,84.0
+2025-04-24,10241,Office Chair,Furniture,North,Consumer,3,0.1,486.0,321.0
+2025-07-05,10242,Smartphone,Electronics,East,Student,2,0.05,798.0,658.0
+2025-05-04,10243,Desk,Furniture,North,Corporate,4,0.05,836.0,596.0
+2025-08-01,10244,Office Chair,Furniture,West,Corporate,4,0,720,500
+2025-11-15,10245,Office Chair,Furniture,North,Consumer,5,0.1,810.0,535.0
+2025-12-01,10246,Desk,Furniture,South,Corporate,5,0.15,935.0,635.0
+2025-12-28,10247,Keyboard,Electronics,South,Student,5,0.15,276.25,151.25
+2025-11-21,10248,Keyboard,Electronics,North,Corporate,2,0.05,123.5,73.5
+2025-05-14,10249,Running Shoes,Sports,South,Corporate,3,0,285,180
+2025-07-15,10250,Headphones,Electronics,North,Student,3,0.15,204.0,114.0
+2025-11-21,10251,Running Shoes,Sports,East,Consumer,5,0.05,451.25,276.25
+2025-02-09,10252,Running Shoes,Sports,South,Consumer,4,0,380,240
+2025-06-28,10253,Office Chair,Furniture,West,Student,5,0,900,625
+2025-09-21,10254,Office Chair,Furniture,East,Student,4,0,720,500
+2025-12-07,10255,Backpack,Accessories,South,Corporate,4,0.15,187.0,99.0
+2025-12-21,10256,Water Bottle,Home,North,Corporate,1,0.1,22.5,13.5
+2025-07-01,10257,Desk,Furniture,North,Corporate,4,0,880,640
+2025-10-04,10258,Running Shoes,Sports,South,Corporate,3,0.1,256.5,151.5
+2025-04-15,10259,Running Shoes,Sports,South,Consumer,5,0.15,403.75,228.75
+2025-11-16,10260,Headphones,Electronics,South,Consumer,1,0.05,76.0,46.0
+2025-08-25,10261,Backpack,Accessories,South,Corporate,4,0.1,198.0,110.0
+2025-05-22,10262,Backpack,Accessories,East,Corporate,2,0.15,93.5,49.5
+2025-01-12,10263,Headphones,Electronics,South,Student,4,0.1,288.0,168.0
+2025-08-14,10264,Desk,Furniture,North,Student,3,0.15,561.0,381.0
+2025-05-02,10265,Backpack,Accessories,North,Student,2,0.15,93.5,49.5
+2025-09-21,10266,Backpack,Accessories,North,Student,2,0.1,99.0,55.0
+2025-02-09,10267,Laptop,Electronics,North,Student,2,0.1,1170.0,990.0
+2025-03-12,10268,Headphones,Electronics,South,Consumer,2,0.15,136.0,76.0
+2025-03-22,10269,Running Shoes,Sports,East,Consumer,5,0,475,300
+2025-09-24,10270,Coffee Maker,Home,West,Student,2,0,240,156
+2025-02-14,10271,Smartphone,Electronics,South,Consumer,5,0.1,1890.0,1540.0
+2025-09-16,10272,Coffee Maker,Home,West,Consumer,4,0,480,312
+2025-08-18,10273,Coffee Maker,Home,North,Consumer,2,0.05,228.0,144.0
+2025-12-22,10274,Backpack,Accessories,East,Corporate,4,0.15,187.0,99.0
+2025-07-06,10275,Backpack,Accessories,East,Student,4,0,220,132
+2025-10-22,10276,Laptop,Electronics,East,Consumer,1,0,650,560
+2025-08-02,10277,Water Bottle,Home,South,Student,4,0.05,95.0,59.0
+2025-06-28,10278,Running Shoes,Sports,East,Corporate,2,0,190,120
+2025-09-10,10279,Coffee Maker,Home,West,Corporate,5,0.05,570.0,360.0
+2025-09-27,10280,Running Shoes,Sports,East,Corporate,3,0,285,180
+2025-07-17,10281,Backpack,Accessories,East,Student,4,0.1,198.0,110.0
+2025-11-26,10282,Backpack,Accessories,North,Corporate,2,0.15,93.5,49.5
+2025-12-05,10283,Office Chair,Furniture,North,Consumer,3,0.1,486.0,321.0
+2025-07-13,10284,Running Shoes,Sports,East,Consumer,5,0,475,300
+2025-04-20,10285,Laptop,Electronics,North,Student,1,0.15,552.5,462.5
+2025-07-21,10286,Water Bottle,Home,North,Consumer,5,0.05,118.75,73.75
+2025-11-04,10287,Laptop,Electronics,South,Consumer,4,0.05,2470.0,2110.0
+2025-11-12,10288,Running Shoes,Sports,South,Corporate,1,0,95,60
+2025-05-14,10289,Water Bottle,Home,North,Corporate,3,0.05,71.25,44.25
+2025-10-16,10290,Laptop,Electronics,North,Consumer,4,0,2600,2240
+2025-12-15,10291,Running Shoes,Sports,North,Consumer,5,0.15,403.75,228.75
+2025-10-16,10292,Running Shoes,Sports,West,Student,5,0.05,451.25,276.25
+2025-11-07,10293,Smartphone,Electronics,South,Student,1,0.15,357.0,287.0
+2025-01-22,10294,Laptop,Electronics,North,Consumer,4,0,2600,2240
+2025-03-01,10295,Office Chair,Furniture,East,Student,1,0.15,153.0,98.0
+2025-08-02,10296,Keyboard,Electronics,East,Student,2,0.05,123.5,73.5
+2025-05-15,10297,Headphones,Electronics,East,Consumer,1,0.15,68.0,38.0
+2025-01-21,10298,Laptop,Electronics,North,Corporate,1,0,650,560
+2025-12-28,10299,Desk,Furniture,West,Student,3,0.05,627.0,447.0
+2025-06-16,10300,Laptop,Electronics,South,Consumer,3,0.15,1657.5,1387.5
+2025-11-21,10301,Smartphone,Electronics,West,Corporate,3,0.05,1197.0,987.0
+2025-05-10,10302,Running Shoes,Sports,East,Consumer,4,0.1,342.0,202.0
+2025-06-27,10303,Keyboard,Electronics,South,Student,5,0,325,200
+2025-07-13,10304,Desk,Furniture,West,Student,5,0.05,1045.0,745.0
+2025-04-10,10305,Running Shoes,Sports,North,Corporate,5,0.15,403.75,228.75
+2025-07-19,10306,Desk,Furniture,North,Corporate,3,0.05,627.0,447.0
+2025-03-28,10307,Headphones,Electronics,West,Corporate,5,0.1,360.0,210.0
+2025-09-26,10308,Water Bottle,Home,West,Consumer,1,0.15,21.25,12.25
+2025-10-22,10309,Office Chair,Furniture,West,Corporate,3,0,540,375
+2025-10-26,10310,Office Chair,Furniture,West,Corporate,3,0,540,375
+2025-09-25,10311,Water Bottle,Home,North,Consumer,1,0.1,22.5,13.5
+2025-09-27,10312,Running Shoes,Sports,East,Corporate,5,0.1,427.5,252.5
+2025-04-07,10313,Water Bottle,Home,South,Consumer,5,0.05,118.75,73.75
+2025-06-13,10314,Headphones,Electronics,South,Consumer,3,0.1,216.0,126.0
+2025-06-12,10315,Laptop,Electronics,West,Consumer,4,0,2600,2240
+2025-10-12,10316,Headphones,Electronics,East,Student,3,0,240,150
+2025-02-07,10317,Keyboard,Electronics,West,Student,1,0,65,40
+2025-05-14,10318,Keyboard,Electronics,North,Corporate,2,0.1,117.0,67.0
+2025-03-27,10319,Keyboard,Electronics,North,Corporate,5,0.1,292.5,167.5
+2025-07-01,10320,Office Chair,Furniture,North,Consumer,2,0,360,250
+2025-12-16,10321,Water Bottle,Home,North,Student,3,0.15,63.75,36.75
+2025-12-09,10322,Running Shoes,Sports,East,Student,1,0,95,60
+2025-11-06,10323,Office Chair,Furniture,West,Consumer,1,0.15,153.0,98.0
+2025-12-06,10324,Backpack,Accessories,North,Corporate,2,0.05,104.5,60.5
+2025-09-27,10325,Backpack,Accessories,North,Corporate,1,0,55,33
+2025-01-05,10326,Water Bottle,Home,East,Consumer,4,0,100,64
+2025-10-25,10327,Office Chair,Furniture,North,Corporate,3,0.15,459.0,294.0
+2025-05-04,10328,Backpack,Accessories,East,Corporate,3,0.15,140.25,74.25
+2025-08-26,10329,Running Shoes,Sports,South,Student,2,0.05,180.5,110.5
+2025-12-26,10330,Laptop,Electronics,North,Consumer,4,0.05,2470.0,2110.0
+2025-10-24,10331,Office Chair,Furniture,South,Corporate,1,0.1,162.0,107.0
+2025-01-15,10332,Smartphone,Electronics,East,Corporate,4,0,1680,1400
+2025-02-05,10333,Office Chair,Furniture,East,Consumer,4,0.1,648.0,428.0
+2025-12-18,10334,Laptop,Electronics,South,Corporate,2,0.15,1105.0,925.0
+2025-07-08,10335,Headphones,Electronics,South,Consumer,3,0.15,204.0,114.0
+2025-05-26,10336,Desk,Furniture,South,Corporate,5,0.1,990.0,690.0
+2025-06-16,10337,Coffee Maker,Home,North,Consumer,1,0.15,102.0,60.0
+2025-11-18,10338,Water Bottle,Home,West,Corporate,1,0.05,23.75,14.75
+2025-04-14,10339,Smartphone,Electronics,East,Consumer,3,0.1,1134.0,924.0
+2025-07-14,10340,Office Chair,Furniture,South,Consumer,1,0.1,162.0,107.0
+2025-11-15,10341,Desk,Furniture,East,Student,2,0,440,320
+2025-01-06,10342,Headphones,Electronics,East,Corporate,4,0.1,288.0,168.0
+2025-04-19,10343,Laptop,Electronics,South,Consumer,4,0.1,2340.0,1980.0
+2025-04-07,10344,Headphones,Electronics,North,Consumer,5,0.05,380.0,230.0
+2025-05-07,10345,Keyboard,Electronics,South,Student,4,0.05,247.0,147.0
+2025-05-01,10346,Office Chair,Furniture,North,Student,5,0.05,855.0,580.0
+2025-12-17,10347,Water Bottle,Home,East,Corporate,4,0,100,64
+2025-02-14,10348,Desk,Furniture,West,Consumer,4,0,880,640
+2025-03-02,10349,Desk,Furniture,South,Student,2,0.1,396.0,276.0
+2025-10-12,10350,Backpack,Accessories,West,Student,5,0,275,165
+2025-06-27,10351,Smartphone,Electronics,East,Student,1,0.05,399.0,329.0
+2025-01-28,10352,Running Shoes,Sports,North,Student,5,0.1,427.5,252.5
+2025-09-17,10353,Coffee Maker,Home,South,Consumer,4,0,480,312
+2025-04-06,10354,Office Chair,Furniture,North,Corporate,1,0.05,171.0,116.0
+2025-01-04,10355,Desk,Furniture,South,Corporate,5,0,1100,800
+2025-11-17,10356,Laptop,Electronics,South,Student,5,0.15,2762.5,2312.5
+2025-06-23,10357,Coffee Maker,Home,South,Consumer,1,0,120,78
+2025-08-19,10358,Desk,Furniture,East,Consumer,1,0.15,187.0,127.0
+2025-07-18,10359,Smartphone,Electronics,South,Consumer,1,0.05,399.0,329.0
+2025-08-06,10360,Headphones,Electronics,North,Student,5,0.15,340.0,190.0
+2025-10-13,10361,Running Shoes,Sports,North,Corporate,4,0,380,240
+2025-04-23,10362,Backpack,Accessories,West,Student,4,0.1,198.0,110.0
+2025-09-11,10363,Backpack,Accessories,South,Student,4,0,220,132
+2025-07-12,10364,Backpack,Accessories,North,Student,2,0,110,66
+2025-06-07,10365,Headphones,Electronics,North,Consumer,1,0.15,68.0,38.0
+2025-07-21,10366,Headphones,Electronics,North,Consumer,4,0.15,272.0,152.0
+2025-05-21,10367,Laptop,Electronics,North,Student,5,0.1,2925.0,2475.0
+2025-02-14,10368,Smartphone,Electronics,South,Consumer,3,0,1260,1050
+2025-05-21,10369,Desk,Furniture,South,Consumer,1,0.1,198.0,138.0
+2025-09-03,10370,Laptop,Electronics,West,Student,5,0.1,2925.0,2475.0
+2025-08-17,10371,Water Bottle,Home,South,Corporate,2,0,50,32
+2025-05-08,10372,Running Shoes,Sports,North,Student,5,0.1,427.5,252.5
+2025-08-21,10373,Water Bottle,Home,West,Consumer,3,0.05,71.25,44.25
+2025-08-20,10374,Water Bottle,Home,West,Corporate,3,0.1,67.5,40.5
+2025-04-08,10375,Desk,Furniture,South,Student,1,0.1,198.0,138.0
+2025-10-01,10376,Water Bottle,Home,East,Consumer,4,0.15,85.0,49.0
+2025-09-16,10377,Office Chair,Furniture,East,Corporate,3,0.1,486.0,321.0
+2025-01-06,10378,Office Chair,Furniture,North,Student,3,0,540,375
+2025-11-17,10379,Backpack,Accessories,West,Corporate,4,0,220,132
+2025-09-22,10380,Backpack,Accessories,South,Corporate,1,0.05,52.25,30.25
+2025-03-20,10381,Backpack,Accessories,East,Student,3,0.05,156.75,90.75
+2025-05-14,10382,Smartphone,Electronics,North,Consumer,4,0.05,1596.0,1316.0
+2025-10-16,10383,Running Shoes,Sports,West,Student,5,0,475,300
+2025-05-13,10384,Headphones,Electronics,West,Student,4,0,320,200
+2025-12-10,10385,Coffee Maker,Home,East,Corporate,3,0.1,324.0,198.0
+2025-10-21,10386,Water Bottle,Home,East,Consumer,5,0.15,106.25,61.25
+2025-08-06,10387,Coffee Maker,Home,East,Consumer,4,0.1,432.0,264.0
+2025-07-03,10388,Running Shoes,Sports,East,Corporate,5,0.05,451.25,276.25
+2025-06-14,10389,Keyboard,Electronics,North,Consumer,2,0.05,123.5,73.5
+2025-10-10,10390,Laptop,Electronics,East,Student,3,0.15,1657.5,1387.5
+2025-09-13,10391,Keyboard,Electronics,West,Corporate,4,0.15,221.0,121.0
+2025-11-15,10392,Laptop,Electronics,North,Student,5,0.1,2925.0,2475.0
+2025-04-14,10393,Smartphone,Electronics,East,Student,5,0,2100,1750
+2025-10-07,10394,Running Shoes,Sports,West,Corporate,5,0.05,451.25,276.25
+2025-10-23,10395,Running Shoes,Sports,North,Consumer,4,0.1,342.0,202.0
+2025-06-27,10396,Backpack,Accessories,East,Student,3,0,165,99
+2025-11-23,10397,Headphones,Electronics,East,Student,1,0.1,72.0,42.0
+2025-09-27,10398,Running Shoes,Sports,South,Student,2,0.1,171.0,101.0
+2025-03-21,10399,Office Chair,Furniture,North,Corporate,4,0,720,500
+2025-12-01,10400,Keyboard,Electronics,North,Corporate,1,0.15,55.25,30.25
+2025-05-27,10401,Water Bottle,Home,North,Student,1,0.15,21.25,12.25
+2025-04-16,10402,Laptop,Electronics,East,Student,1,0.05,617.5,527.5
+2025-03-14,10403,Water Bottle,Home,North,Consumer,5,0.05,118.75,73.75
+2025-09-01,10404,Headphones,Electronics,North,Consumer,5,0,400,250
+2025-08-20,10405,Headphones,Electronics,West,Consumer,5,0.15,340.0,190.0
+2025-06-23,10406,Laptop,Electronics,South,Corporate,5,0.05,3087.5,2637.5
+2025-01-21,10407,Desk,Furniture,North,Student,2,0.1,396.0,276.0
+2025-04-20,10408,Smartphone,Electronics,West,Consumer,3,0.15,1071.0,861.0
+2025-07-15,10409,Laptop,Electronics,North,Student,2,0,1300,1120
+2025-04-06,10410,Office Chair,Furniture,South,Corporate,2,0,360,250
+2025-05-20,10411,Laptop,Electronics,East,Corporate,4,0.15,2210.0,1850.0
+2025-11-22,10412,Smartphone,Electronics,South,Corporate,2,0.15,714.0,574.0
+2025-12-01,10413,Desk,Furniture,South,Consumer,4,0.15,748.0,508.0
+2025-06-06,10414,Headphones,Electronics,North,Corporate,2,0.15,136.0,76.0
+2025-06-11,10415,Running Shoes,Sports,West,Corporate,5,0,475,300
+2025-02-27,10416,Running Shoes,Sports,East,Student,1,0.15,80.75,45.75
+2025-04-10,10417,Office Chair,Furniture,East,Consumer,4,0.15,612.0,392.0
+2025-05-11,10418,Running Shoes,Sports,South,Consumer,1,0,95,60
+2025-04-18,10419,Headphones,Electronics,South,Student,1,0.1,72.0,42.0
+2025-04-12,10420,Coffee Maker,Home,East,Consumer,4,0.05,456.0,288.0
+2025-11-10,10421,Running Shoes,Sports,West,Student,4,0.05,361.0,221.0
+2025-08-23,10422,Office Chair,Furniture,East,Student,2,0.05,342.0,232.0
+2025-06-13,10423,Coffee Maker,Home,South,Consumer,5,0.05,570.0,360.0
+2025-02-24,10424,Smartphone,Electronics,West,Consumer,5,0.1,1890.0,1540.0
+2025-05-13,10425,Keyboard,Electronics,North,Student,2,0,130,80
+2025-06-22,10426,Headphones,Electronics,North,Consumer,2,0.05,152.0,92.0
+2025-09-07,10427,Water Bottle,Home,North,Student,3,0.1,67.5,40.5
+2025-04-05,10428,Desk,Furniture,West,Corporate,1,0.1,198.0,138.0
+2025-08-09,10429,Backpack,Accessories,South,Consumer,4,0.05,209.0,121.0
+2025-07-22,10430,Backpack,Accessories,West,Consumer,3,0,165,99
+2025-11-06,10431,Running Shoes,Sports,East,Consumer,3,0,285,180
+2025-12-23,10432,Desk,Furniture,North,Corporate,5,0.05,1045.0,745.0
+2025-03-07,10433,Laptop,Electronics,East,Consumer,5,0.15,2762.5,2312.5
+2025-09-21,10434,Running Shoes,Sports,South,Student,1,0.1,85.5,50.5
+2025-08-14,10435,Office Chair,Furniture,East,Consumer,5,0.1,810.0,535.0
+2025-01-08,10436,Smartphone,Electronics,North,Consumer,3,0,1260,1050
+2025-06-14,10437,Backpack,Accessories,West,Student,2,0,110,66
+2025-05-12,10438,Keyboard,Electronics,West,Corporate,2,0,130,80
+2025-12-17,10439,Backpack,Accessories,North,Student,5,0.15,233.75,123.75
+2025-11-16,10440,Office Chair,Furniture,South,Consumer,4,0.05,684.0,464.0
+2025-03-25,10441,Water Bottle,Home,South,Student,3,0.05,71.25,44.25
+2025-01-12,10442,Desk,Furniture,East,Corporate,2,0.05,418.0,298.0
+2025-11-05,10443,Smartphone,Electronics,South,Student,2,0.1,756.0,616.0
+2025-04-01,10444,Coffee Maker,Home,West,Consumer,4,0.05,456.0,288.0
+2025-03-19,10445,Backpack,Accessories,South,Corporate,3,0.05,156.75,90.75
+2025-07-22,10446,Smartphone,Electronics,South,Student,5,0.05,1995.0,1645.0
+2025-04-23,10447,Coffee Maker,Home,East,Consumer,4,0,480,312
+2025-04-02,10448,Backpack,Accessories,East,Corporate,4,0,220,132
+2025-12-15,10449,Office Chair,Furniture,North,Consumer,1,0.1,162.0,107.0
+2025-08-10,10450,Backpack,Accessories,South,Student,4,0.1,198.0,110.0
+2025-01-25,10451,Smartphone,Electronics,West,Consumer,1,0.15,357.0,287.0
+2025-05-21,10452,Backpack,Accessories,West,Corporate,5,0,275,165
+2025-09-01,10453,Coffee Maker,Home,East,Consumer,2,0.1,216.0,132.0
+2025-12-21,10454,Desk,Furniture,South,Consumer,5,0.1,990.0,690.0
+2025-01-27,10455,Headphones,Electronics,South,Corporate,1,0.15,68.0,38.0
+2025-11-04,10456,Backpack,Accessories,East,Student,2,0.05,104.5,60.5
+2025-07-21,10457,Keyboard,Electronics,East,Corporate,3,0.05,185.25,110.25
+2025-03-27,10458,Office Chair,Furniture,East,Consumer,3,0.1,486.0,321.0
+2025-02-02,10459,Laptop,Electronics,South,Corporate,1,0.15,552.5,462.5
+2025-12-10,10460,Running Shoes,Sports,North,Consumer,4,0.05,361.0,221.0
+2025-03-21,10461,Office Chair,Furniture,West,Consumer,2,0.15,306.0,196.0
+2025-08-07,10462,Laptop,Electronics,East,Consumer,4,0.05,2470.0,2110.0
+2025-09-05,10463,Laptop,Electronics,East,Consumer,5,0.15,2762.5,2312.5
+2025-12-11,10464,Laptop,Electronics,North,Corporate,5,0.15,2762.5,2312.5
+2025-12-13,10465,Laptop,Electronics,East,Consumer,2,0.05,1235.0,1055.0
+2025-11-19,10466,Coffee Maker,Home,South,Corporate,5,0.1,540.0,330.0
+2025-06-14,10467,Smartphone,Electronics,South,Corporate,5,0.15,1785.0,1435.0
+2025-02-24,10468,Keyboard,Electronics,East,Student,5,0,325,200
+2025-10-12,10469,Desk,Furniture,West,Student,5,0.15,935.0,635.0
+2025-06-28,10470,Headphones,Electronics,South,Consumer,3,0,240,150
+2025-03-18,10471,Coffee Maker,Home,West,Corporate,1,0.1,108.0,66.0
+2025-10-13,10472,Water Bottle,Home,East,Consumer,2,0.15,42.5,24.5
+2025-04-08,10473,Office Chair,Furniture,East,Student,2,0,360,250
+2025-09-23,10474,Smartphone,Electronics,West,Consumer,2,0.1,756.0,616.0
+2025-04-24,10475,Water Bottle,Home,North,Corporate,4,0,100,64
+2025-03-21,10476,Smartphone,Electronics,North,Corporate,4,0,1680,1400
+2025-03-19,10477,Running Shoes,Sports,West,Consumer,5,0.05,451.25,276.25
+2025-10-13,10478,Headphones,Electronics,South,Consumer,3,0,240,150
+2025-01-15,10479,Backpack,Accessories,East,Consumer,1,0.05,52.25,30.25
+2025-02-19,10480,Headphones,Electronics,North,Student,4,0.05,304.0,184.0
+2025-06-26,10481,Backpack,Accessories,North,Corporate,2,0.1,99.0,55.0
+2025-06-24,10482,Smartphone,Electronics,West,Consumer,2,0.1,756.0,616.0
+2025-02-18,10483,Keyboard,Electronics,East,Student,3,0.1,175.5,100.5
+2025-11-09,10484,Smartphone,Electronics,East,Consumer,1,0.05,399.0,329.0
+2025-10-04,10485,Coffee Maker,Home,North,Corporate,1,0.15,102.0,60.0
+2025-05-05,10486,Smartphone,Electronics,East,Student,1,0.05,399.0,329.0
+2025-10-18,10487,Running Shoes,Sports,East,Corporate,2,0.1,171.0,101.0
+2025-06-16,10488,Laptop,Electronics,West,Consumer,1,0.05,617.5,527.5
+2025-03-27,10489,Laptop,Electronics,West,Consumer,1,0.15,552.5,462.5
+2025-04-12,10490,Coffee Maker,Home,East,Student,4,0,480,312
+2025-03-07,10491,Office Chair,Furniture,South,Corporate,3,0,540,375
+2025-10-13,10492,Coffee Maker,Home,East,Corporate,3,0.15,306.0,180.0
+2025-10-11,10493,Laptop,Electronics,South,Consumer,3,0.15,1657.5,1387.5
+2025-10-21,10494,Office Chair,Furniture,South,Student,4,0,720,500
+2025-07-03,10495,Headphones,Electronics,East,Corporate,3,0.1,216.0,126.0
+2025-09-23,10496,Keyboard,Electronics,North,Student,5,0.05,308.75,183.75
+2025-07-12,10497,Smartphone,Electronics,East,Consumer,2,0,840,700
+2025-05-24,10498,Headphones,Electronics,East,Student,1,0.1,72.0,42.0
+2025-09-11,10499,Office Chair,Furniture,North,Student,3,0.15,459.0,294.0
+2025-08-08,10500,Backpack,Accessories,South,Corporate,3,0.1,148.5,82.5
+2025-04-28,10501,Headphones,Electronics,West,Corporate,2,0,160,100
+2025-10-06,10502,Coffee Maker,Home,North,Consumer,4,0.1,432.0,264.0
+2025-05-03,10503,Desk,Furniture,South,Student,3,0.1,594.0,414.0
+2025-03-19,10504,Smartphone,Electronics,East,Corporate,5,0.1,1890.0,1540.0
+2025-12-27,10505,Backpack,Accessories,West,Corporate,4,0,220,132
+2025-05-25,10506,Headphones,Electronics,South,Student,3,0,240,150
+2025-12-07,10507,Desk,Furniture,North,Corporate,2,0,440,320
+2025-10-28,10508,Coffee Maker,Home,North,Consumer,2,0.1,216.0,132.0
+2025-03-03,10509,Office Chair,Furniture,North,Student,1,0,180,125
+2025-01-09,10510,Backpack,Accessories,North,Student,2,0.05,104.5,60.5
+2025-04-11,10511,Backpack,Accessories,North,Student,1,0.1,49.5,27.5
+2025-10-06,10512,Coffee Maker,Home,North,Corporate,4,0.1,432.0,264.0
+2025-11-25,10513,Laptop,Electronics,West,Student,1,0.1,585.0,495.0
+2025-08-01,10514,Running Shoes,Sports,East,Student,3,0,285,180
+2025-07-06,10515,Backpack,Accessories,North,Consumer,1,0.1,49.5,27.5
+2025-03-12,10516,Headphones,Electronics,East,Corporate,2,0,160,100
+2025-11-22,10517,Backpack,Accessories,East,Consumer,5,0.05,261.25,151.25
+2025-12-25,10518,Keyboard,Electronics,North,Student,3,0.15,165.75,90.75
+2025-12-18,10519,Desk,Furniture,East,Corporate,5,0.15,935.0,635.0
+2025-05-09,10520,Water Bottle,Home,North,Student,5,0.05,118.75,73.75
+2025-11-05,10521,Coffee Maker,Home,South,Corporate,1,0.1,108.0,66.0
+2025-10-04,10522,Smartphone,Electronics,North,Student,1,0.05,399.0,329.0
+2025-09-09,10523,Water Bottle,Home,East,Student,2,0.05,47.5,29.5
+2025-12-17,10524,Headphones,Electronics,North,Corporate,2,0.05,152.0,92.0
+2025-08-21,10525,Office Chair,Furniture,East,Corporate,4,0.05,684.0,464.0
+2025-06-04,10526,Coffee Maker,Home,North,Consumer,2,0,240,156
+2025-01-19,10527,Running Shoes,Sports,West,Corporate,3,0.05,270.75,165.75
+2025-01-01,10528,Running Shoes,Sports,East,Student,2,0.1,171.0,101.0
+2025-04-07,10529,Running Shoes,Sports,East,Corporate,2,0.1,171.0,101.0
+2025-08-19,10530,Desk,Furniture,South,Corporate,3,0.05,627.0,447.0
+2025-05-03,10531,Desk,Furniture,East,Consumer,2,0.1,396.0,276.0
+2025-03-22,10532,Coffee Maker,Home,West,Consumer,2,0.1,216.0,132.0
+2025-04-02,10533,Keyboard,Electronics,West,Consumer,1,0.1,58.5,33.5
+2025-05-26,10534,Running Shoes,Sports,North,Consumer,2,0,190,120
+2025-05-17,10535,Laptop,Electronics,East,Consumer,2,0.05,1235.0,1055.0
+2025-11-03,10536,Headphones,Electronics,West,Corporate,4,0.15,272.0,152.0
+2025-01-07,10537,Running Shoes,Sports,North,Consumer,3,0.05,270.75,165.75
+2025-10-19,10538,Headphones,Electronics,West,Student,5,0.05,380.0,230.0
+2025-01-03,10539,Smartphone,Electronics,North,Consumer,1,0.1,378.0,308.0
+2025-09-01,10540,Coffee Maker,Home,South,Consumer,2,0.15,204.0,120.0
+2025-11-17,10541,Water Bottle,Home,East,Corporate,2,0,50,32
+2025-04-24,10542,Smartphone,Electronics,North,Corporate,3,0.05,1197.0,987.0
+2025-05-03,10543,Headphones,Electronics,North,Consumer,1,0.1,72.0,42.0
+2025-07-09,10544,Water Bottle,Home,North,Corporate,1,0.1,22.5,13.5
+2025-09-18,10545,Laptop,Electronics,East,Student,4,0.1,2340.0,1980.0
+2025-07-11,10546,Running Shoes,Sports,West,Corporate,3,0.15,242.25,137.25
+2025-07-26,10547,Headphones,Electronics,South,Student,4,0.15,272.0,152.0
+2025-10-23,10548,Laptop,Electronics,West,Consumer,2,0.1,1170.0,990.0
+2025-02-23,10549,Office Chair,Furniture,North,Corporate,1,0,180,125
+2025-11-18,10550,Water Bottle,Home,East,Corporate,3,0.15,63.75,36.75
+2025-08-17,10551,Keyboard,Electronics,East,Student,1,0.15,55.25,30.25
+2025-04-12,10552,Water Bottle,Home,North,Corporate,4,0.15,85.0,49.0
+2025-10-03,10553,Water Bottle,Home,South,Student,3,0.1,67.5,40.5
+2025-08-17,10554,Desk,Furniture,West,Student,3,0.1,594.0,414.0
+2025-02-17,10555,Office Chair,Furniture,South,Student,2,0.1,324.0,214.0
+2025-04-05,10556,Headphones,Electronics,West,Consumer,3,0.05,228.0,138.0
+2025-07-27,10557,Laptop,Electronics,West,Consumer,3,0.1,1755.0,1485.0
+2025-12-13,10558,Running Shoes,Sports,North,Corporate,2,0.1,171.0,101.0
+2025-09-15,10559,Backpack,Accessories,North,Corporate,5,0.1,247.5,137.5
+2025-08-15,10560,Running Shoes,Sports,West,Student,3,0,285,180
+2025-03-22,10561,Headphones,Electronics,South,Corporate,5,0,400,250
+2025-11-20,10562,Coffee Maker,Home,East,Student,5,0.05,570.0,360.0
+2025-05-18,10563,Backpack,Accessories,South,Consumer,4,0,220,132
+2025-01-10,10564,Keyboard,Electronics,East,Corporate,3,0.05,185.25,110.25
+2025-05-03,10565,Desk,Furniture,West,Consumer,2,0.15,374.0,254.0
+2025-07-20,10566,Office Chair,Furniture,East,Consumer,2,0.1,324.0,214.0
+2025-06-23,10567,Coffee Maker,Home,East,Corporate,4,0,480,312
+2025-05-08,10568,Running Shoes,Sports,West,Student,5,0.1,427.5,252.5
+2025-04-03,10569,Headphones,Electronics,South,Corporate,5,0.1,360.0,210.0
+2025-08-13,10570,Smartphone,Electronics,West,Corporate,1,0.15,357.0,287.0
+2025-10-15,10571,Laptop,Electronics,West,Corporate,1,0.15,552.5,462.5
+2025-02-13,10572,Coffee Maker,Home,West,Consumer,2,0.15,204.0,120.0
+2025-11-24,10573,Water Bottle,Home,South,Corporate,1,0.05,23.75,14.75
+2025-11-18,10574,Water Bottle,Home,East,Corporate,1,0.1,22.5,13.5
+2025-02-28,10575,Coffee Maker,Home,North,Student,1,0.05,114.0,72.0
+2025-08-28,10576,Laptop,Electronics,South,Student,1,0,650,560
+2025-11-23,10577,Coffee Maker,Home,East,Corporate,1,0.05,114.0,72.0
+2025-12-27,10578,Laptop,Electronics,South,Corporate,5,0.15,2762.5,2312.5
+2025-06-07,10579,Laptop,Electronics,North,Consumer,2,0.1,1170.0,990.0
+2025-09-03,10580,Water Bottle,Home,East,Corporate,3,0.1,67.5,40.5
+2025-09-17,10581,Desk,Furniture,West,Student,3,0.15,561.0,381.0
+2025-05-28,10582,Laptop,Electronics,West,Corporate,3,0.05,1852.5,1582.5
+2025-05-05,10583,Water Bottle,Home,North,Consumer,3,0.05,71.25,44.25
+2025-08-23,10584,Water Bottle,Home,South,Corporate,3,0.15,63.75,36.75
+2025-08-24,10585,Backpack,Accessories,East,Consumer,2,0,110,66
+2025-07-02,10586,Water Bottle,Home,East,Consumer,1,0.1,22.5,13.5
+2025-04-26,10587,Coffee Maker,Home,West,Corporate,3,0.05,342.0,216.0
+2025-04-06,10588,Coffee Maker,Home,West,Student,2,0,240,156
+2025-03-27,10589,Smartphone,Electronics,West,Consumer,1,0,420,350
+2025-12-16,10590,Laptop,Electronics,South,Student,5,0.05,3087.5,2637.5
+2025-09-05,10591,Desk,Furniture,South,Student,2,0.05,418.0,298.0
+2025-02-26,10592,Smartphone,Electronics,North,Consumer,4,0.05,1596.0,1316.0
+2025-11-23,10593,Running Shoes,Sports,West,Student,2,0.1,171.0,101.0
+2025-01-02,10594,Running Shoes,Sports,South,Corporate,2,0.05,180.5,110.5
+2025-10-23,10595,Desk,Furniture,South,Corporate,2,0.1,396.0,276.0
+2025-09-05,10596,Desk,Furniture,South,Corporate,3,0.05,627.0,447.0
+2025-07-21,10597,Laptop,Electronics,East,Consumer,3,0.05,1852.5,1582.5
+2025-04-05,10598,Water Bottle,Home,South,Corporate,1,0.15,21.25,12.25
+2025-02-27,10599,Backpack,Accessories,East,Consumer,4,0,220,132
+2025-09-10,10600,Office Chair,Furniture,West,Corporate,5,0,900,625
+2025-02-16,10601,Laptop,Electronics,East,Corporate,4,0.05,2470.0,2110.0
+2025-09-07,10602,Keyboard,Electronics,South,Corporate,5,0,325,200
+2025-10-02,10603,Desk,Furniture,North,Consumer,2,0.1,396.0,276.0
+2025-03-02,10604,Backpack,Accessories,South,Corporate,2,0.1,99.0,55.0
+2025-08-11,10605,Backpack,Accessories,East,Consumer,4,0.05,209.0,121.0
+2025-02-04,10606,Smartphone,Electronics,North,Consumer,3,0.15,1071.0,861.0
+2025-08-02,10607,Keyboard,Electronics,North,Student,4,0,260,160
+2025-07-14,10608,Keyboard,Electronics,East,Consumer,1,0.05,61.75,36.75
+2025-06-22,10609,Backpack,Accessories,North,Corporate,2,0.05,104.5,60.5
+2025-05-09,10610,Laptop,Electronics,North,Consumer,4,0.05,2470.0,2110.0
+2025-03-09,10611,Office Chair,Furniture,North,Corporate,1,0.15,153.0,98.0
+2025-03-17,10612,Coffee Maker,Home,East,Corporate,2,0,240,156
+2025-07-05,10613,Office Chair,Furniture,South,Student,3,0.05,513.0,348.0
+2025-04-01,10614,Water Bottle,Home,North,Consumer,5,0,125,80
+2025-04-03,10615,Coffee Maker,Home,South,Consumer,5,0.05,570.0,360.0
+2025-07-20,10616,Desk,Furniture,North,Corporate,1,0.15,187.0,127.0
+2025-02-08,10617,Keyboard,Electronics,South,Student,1,0.05,61.75,36.75
+2025-04-20,10618,Water Bottle,Home,East,Consumer,1,0,25,16
+2025-10-27,10619,Laptop,Electronics,East,Corporate,2,0.05,1235.0,1055.0
+2025-10-01,10620,Smartphone,Electronics,East,Corporate,4,0.05,1596.0,1316.0
+2025-02-05,10621,Running Shoes,Sports,South,Consumer,1,0.05,90.25,55.25
+2025-04-08,10622,Backpack,Accessories,East,Student,2,0.05,104.5,60.5
+2025-08-16,10623,Smartphone,Electronics,East,Consumer,1,0,420,350
+2025-04-28,10624,Keyboard,Electronics,East,Corporate,1,0,65,40
+2025-10-26,10625,Smartphone,Electronics,West,Student,3,0.05,1197.0,987.0
+2025-05-02,10626,Coffee Maker,Home,West,Student,2,0.1,216.0,132.0
+2025-07-27,10627,Keyboard,Electronics,East,Student,2,0.15,110.5,60.5
+2025-11-03,10628,Keyboard,Electronics,East,Consumer,5,0,325,200
+2025-10-18,10629,Office Chair,Furniture,South,Corporate,2,0.15,306.0,196.0
+2025-07-26,10630,Keyboard,Electronics,East,Corporate,1,0.15,55.25,30.25
+2025-04-22,10631,Running Shoes,Sports,West,Corporate,1,0.1,85.5,50.5
+2025-08-04,10632,Laptop,Electronics,West,Corporate,3,0,1950,1680
+2025-05-05,10633,Running Shoes,Sports,East,Student,5,0.15,403.75,228.75
+2025-06-28,10634,Office Chair,Furniture,West,Student,1,0.15,153.0,98.0
+2025-06-09,10635,Laptop,Electronics,South,Student,3,0,1950,1680
+2025-11-04,10636,Coffee Maker,Home,South,Student,4,0.05,456.0,288.0
+2025-03-09,10637,Laptop,Electronics,East,Consumer,4,0.15,2210.0,1850.0
+2025-04-27,10638,Backpack,Accessories,West,Corporate,2,0.1,99.0,55.0
+2025-09-28,10639,Coffee Maker,Home,South,Corporate,3,0.05,342.0,216.0
+2025-01-04,10640,Water Bottle,Home,South,Corporate,1,0.05,23.75,14.75
+2025-12-22,10641,Keyboard,Electronics,North,Student,3,0.1,175.5,100.5
+2025-03-22,10642,Water Bottle,Home,West,Consumer,4,0.1,90.0,54.0
+2025-06-09,10643,Water Bottle,Home,East,Corporate,5,0.15,106.25,61.25
+2025-09-21,10644,Desk,Furniture,West,Corporate,4,0,880,640
+2025-01-18,10645,Backpack,Accessories,West,Corporate,1,0,55,33
+2025-03-02,10646,Desk,Furniture,East,Corporate,5,0.15,935.0,635.0
+2025-05-07,10647,Headphones,Electronics,North,Corporate,1,0.05,76.0,46.0
+2025-11-21,10648,Headphones,Electronics,South,Corporate,5,0.1,360.0,210.0
+2025-07-21,10649,Water Bottle,Home,North,Student,1,0.15,21.25,12.25
+2025-12-23,10650,Running Shoes,Sports,East,Corporate,4,0.1,342.0,202.0
+2025-08-26,10651,Headphones,Electronics,East,Consumer,5,0,400,250
+2025-01-10,10652,Office Chair,Furniture,South,Student,5,0.05,855.0,580.0
+2025-10-13,10653,Desk,Furniture,East,Student,1,0.1,198.0,138.0
+2025-05-07,10654,Headphones,Electronics,East,Corporate,3,0.15,204.0,114.0
+2025-11-12,10655,Running Shoes,Sports,West,Corporate,1,0.1,85.5,50.5
+2025-05-07,10656,Running Shoes,Sports,West,Student,4,0,380,240
+2025-06-05,10657,Running Shoes,Sports,East,Student,2,0,190,120
+2025-11-25,10658,Coffee Maker,Home,North,Corporate,5,0.15,510.0,300.0
+2025-12-17,10659,Running Shoes,Sports,East,Student,3,0.15,242.25,137.25
+2025-08-02,10660,Smartphone,Electronics,East,Corporate,3,0,1260,1050
+2025-05-03,10661,Keyboard,Electronics,North,Student,3,0.05,185.25,110.25
+2025-05-21,10662,Running Shoes,Sports,South,Student,1,0.05,90.25,55.25
+2025-07-13,10663,Smartphone,Electronics,West,Corporate,4,0.1,1512.0,1232.0
+2025-03-18,10664,Backpack,Accessories,West,Student,3,0.05,156.75,90.75
+2025-04-22,10665,Desk,Furniture,North,Corporate,2,0.1,396.0,276.0
+2025-01-19,10666,Smartphone,Electronics,West,Corporate,5,0.05,1995.0,1645.0
+2025-12-26,10667,Office Chair,Furniture,South,Consumer,5,0.1,810.0,535.0
+2025-09-10,10668,Office Chair,Furniture,North,Student,2,0,360,250
+2025-03-20,10669,Running Shoes,Sports,East,Student,3,0.15,242.25,137.25
+2025-10-20,10670,Smartphone,Electronics,South,Consumer,5,0.1,1890.0,1540.0
+2025-06-12,10671,Desk,Furniture,North,Student,1,0,220,160
+2025-02-07,10672,Water Bottle,Home,North,Corporate,1,0.1,22.5,13.5
+2025-05-15,10673,Headphones,Electronics,North,Consumer,4,0,320,200
+2025-02-08,10674,Water Bottle,Home,East,Student,4,0.15,85.0,49.0
+2025-09-07,10675,Backpack,Accessories,South,Corporate,3,0.05,156.75,90.75
+2025-12-08,10676,Keyboard,Electronics,South,Consumer,5,0,325,200
+2025-07-03,10677,Water Bottle,Home,East,Student,3,0.1,67.5,40.5
+2025-02-13,10678,Smartphone,Electronics,West,Consumer,5,0.15,1785.0,1435.0
+2025-09-22,10679,Laptop,Electronics,East,Consumer,3,0.1,1755.0,1485.0
+2025-03-15,10680,Coffee Maker,Home,West,Consumer,5,0.15,510.0,300.0
+2025-04-13,10681,Backpack,Accessories,South,Corporate,5,0,275,165
+2025-12-15,10682,Office Chair,Furniture,South,Student,1,0,180,125
+2025-04-24,10683,Office Chair,Furniture,North,Student,3,0.1,486.0,321.0
+2025-02-07,10684,Keyboard,Electronics,West,Consumer,1,0.1,58.5,33.5
+2025-09-21,10685,Water Bottle,Home,South,Student,3,0.1,67.5,40.5
+2025-05-02,10686,Backpack,Accessories,South,Student,3,0,165,99
+2025-01-25,10687,Backpack,Accessories,North,Corporate,4,0.15,187.0,99.0
+2025-06-16,10688,Smartphone,Electronics,North,Corporate,2,0.15,714.0,574.0
+2025-03-17,10689,Backpack,Accessories,East,Student,4,0,220,132
+2025-06-22,10690,Running Shoes,Sports,North,Consumer,2,0.1,171.0,101.0
+2025-07-06,10691,Desk,Furniture,West,Consumer,5,0.15,935.0,635.0
+2025-02-24,10692,Headphones,Electronics,West,Consumer,1,0.05,76.0,46.0
+2025-08-07,10693,Laptop,Electronics,North,Corporate,1,0,650,560
+2025-09-16,10694,Backpack,Accessories,South,Consumer,5,0.15,233.75,123.75
+2025-06-04,10695,Office Chair,Furniture,North,Student,2,0.15,306.0,196.0
+2025-08-19,10696,Headphones,Electronics,West,Consumer,2,0.15,136.0,76.0
+2025-08-13,10697,Keyboard,Electronics,South,Student,1,0.05,61.75,36.75
+2025-10-04,10698,Coffee Maker,Home,West,Student,4,0.05,456.0,288.0
+2025-12-26,10699,Running Shoes,Sports,South,Consumer,1,0.05,90.25,55.25
+2025-12-21,10700,Running Shoes,Sports,North,Consumer,5,0.05,451.25,276.25
+2025-01-15,10701,Smartphone,Electronics,North,Corporate,2,0,840,700
+2025-11-18,10702,Office Chair,Furniture,West,Corporate,2,0,360,250
+2025-08-16,10703,Laptop,Electronics,North,Student,2,0,1300,1120
+2025-03-20,10704,Smartphone,Electronics,East,Consumer,2,0.05,798.0,658.0
+2025-01-28,10705,Water Bottle,Home,North,Student,4,0,100,64
+2025-09-23,10706,Smartphone,Electronics,North,Student,5,0,2100,1750
+2025-05-13,10707,Water Bottle,Home,North,Student,5,0.15,106.25,61.25
+2025-03-07,10708,Office Chair,Furniture,North,Student,1,0.15,153.0,98.0
+2025-02-18,10709,Office Chair,Furniture,East,Student,4,0,720,500
+2025-12-28,10710,Smartphone,Electronics,North,Consumer,1,0.05,399.0,329.0
+2025-05-25,10711,Backpack,Accessories,East,Consumer,3,0.1,148.5,82.5
+2025-10-25,10712,Coffee Maker,Home,South,Consumer,5,0.1,540.0,330.0
+2025-01-22,10713,Smartphone,Electronics,South,Student,1,0,420,350
+2025-07-25,10714,Running Shoes,Sports,North,Consumer,4,0.05,361.0,221.0
+2025-11-28,10715,Laptop,Electronics,West,Consumer,1,0.05,617.5,527.5
+2025-05-09,10716,Headphones,Electronics,South,Corporate,5,0.15,340.0,190.0
+2025-01-13,10717,Desk,Furniture,North,Consumer,3,0.1,594.0,414.0
+2025-11-25,10718,Coffee Maker,Home,East,Corporate,2,0.15,204.0,120.0
+2025-07-11,10719,Office Chair,Furniture,South,Student,1,0,180,125
+2025-01-11,10720,Backpack,Accessories,North,Student,3,0.05,156.75,90.75
+2025-01-14,10721,Headphones,Electronics,East,Corporate,1,0.1,72.0,42.0
+2025-02-06,10722,Smartphone,Electronics,South,Student,5,0.15,1785.0,1435.0
+2025-04-17,10723,Laptop,Electronics,North,Student,5,0.15,2762.5,2312.5
+2025-05-23,10724,Office Chair,Furniture,East,Corporate,2,0,360,250
+2025-10-20,10725,Smartphone,Electronics,South,Student,2,0.15,714.0,574.0
+2025-04-09,10726,Desk,Furniture,North,Consumer,4,0.1,792.0,552.0
+2025-10-21,10727,Office Chair,Furniture,North,Student,3,0.05,513.0,348.0
+2025-05-03,10728,Smartphone,Electronics,North,Student,4,0,1680,1400
+2025-06-05,10729,Laptop,Electronics,North,Student,1,0,650,560
+2025-12-25,10730,Coffee Maker,Home,West,Consumer,5,0.1,540.0,330.0
+2025-05-14,10731,Smartphone,Electronics,South,Corporate,3,0.15,1071.0,861.0
+2025-06-27,10732,Smartphone,Electronics,South,Consumer,4,0.1,1512.0,1232.0
+2025-02-26,10733,Running Shoes,Sports,East,Student,2,0.05,180.5,110.5
+2025-10-28,10734,Backpack,Accessories,South,Consumer,3,0,165,99
+2025-11-22,10735,Smartphone,Electronics,East,Consumer,2,0.1,756.0,616.0
+2025-08-27,10736,Laptop,Electronics,North,Corporate,2,0,1300,1120
+2025-10-02,10737,Desk,Furniture,North,Corporate,1,0.05,209.0,149.0
+2025-03-12,10738,Laptop,Electronics,South,Consumer,3,0.1,1755.0,1485.0
+2025-06-06,10739,Backpack,Accessories,North,Consumer,3,0.1,148.5,82.5
+2025-07-08,10740,Headphones,Electronics,South,Consumer,3,0,240,150
+2025-04-09,10741,Running Shoes,Sports,North,Consumer,3,0.15,242.25,137.25
+2025-06-10,10742,Smartphone,Electronics,North,Corporate,4,0.05,1596.0,1316.0
+2025-02-15,10743,Coffee Maker,Home,West,Consumer,4,0,480,312
+2025-08-06,10744,Running Shoes,Sports,South,Corporate,1,0.15,80.75,45.75
+2025-02-03,10745,Coffee Maker,Home,East,Corporate,1,0.05,114.0,72.0
+2025-04-18,10746,Coffee Maker,Home,North,Consumer,4,0.1,432.0,264.0
+2025-08-19,10747,Water Bottle,Home,West,Consumer,2,0.05,47.5,29.5
+2025-09-08,10748,Laptop,Electronics,South,Student,4,0,2600,2240
+2025-02-16,10749,Backpack,Accessories,East,Corporate,2,0,110,66
+2025-02-21,10750,Coffee Maker,Home,East,Consumer,2,0.15,204.0,120.0
+2025-11-03,10751,Office Chair,Furniture,North,Student,3,0.1,486.0,321.0
+2025-05-17,10752,Coffee Maker,Home,North,Student,4,0.05,456.0,288.0
+2025-11-22,10753,Water Bottle,Home,North,Student,1,0.15,21.25,12.25
+2025-11-21,10754,Office Chair,Furniture,East,Consumer,4,0.05,684.0,464.0
+2025-12-28,10755,Running Shoes,Sports,East,Student,3,0,285,180
+2025-01-24,10756,Headphones,Electronics,North,Corporate,2,0.15,136.0,76.0
+2025-05-05,10757,Office Chair,Furniture,South,Corporate,1,0.15,153.0,98.0
+2025-04-13,10758,Backpack,Accessories,North,Student,5,0,275,165
+2025-06-08,10759,Headphones,Electronics,North,Corporate,1,0.15,68.0,38.0
+2025-12-22,10760,Backpack,Accessories,South,Student,5,0.15,233.75,123.75
+2025-08-10,10761,Office Chair,Furniture,West,Corporate,2,0.05,342.0,232.0
+2025-01-06,10762,Office Chair,Furniture,East,Corporate,3,0.15,459.0,294.0
+2025-06-08,10763,Laptop,Electronics,North,Consumer,5,0.05,3087.5,2637.5
+2025-10-16,10764,Keyboard,Electronics,West,Consumer,3,0.15,165.75,90.75
+2025-09-09,10765,Desk,Furniture,West,Consumer,2,0,440,320
+2025-03-25,10766,Headphones,Electronics,North,Consumer,5,0.1,360.0,210.0
+2025-03-19,10767,Office Chair,Furniture,West,Corporate,4,0,720,500
+2025-11-28,10768,Desk,Furniture,South,Student,5,0.05,1045.0,745.0
+2025-02-14,10769,Desk,Furniture,North,Consumer,4,0,880,640
+2025-05-28,10770,Desk,Furniture,South,Corporate,1,0.05,209.0,149.0
+2025-07-26,10771,Smartphone,Electronics,North,Corporate,5,0.1,1890.0,1540.0
+2025-11-17,10772,Office Chair,Furniture,South,Corporate,4,0.1,648.0,428.0
+2025-05-06,10773,Smartphone,Electronics,East,Student,5,0.15,1785.0,1435.0
+2025-06-22,10774,Office Chair,Furniture,North,Student,4,0.1,648.0,428.0
+2025-11-07,10775,Laptop,Electronics,East,Consumer,5,0.15,2762.5,2312.5
+2025-06-15,10776,Coffee Maker,Home,East,Consumer,4,0.05,456.0,288.0
+2025-04-13,10777,Running Shoes,Sports,South,Student,1,0.15,80.75,45.75
+2025-12-13,10778,Office Chair,Furniture,West,Corporate,3,0.1,486.0,321.0
+2025-11-09,10779,Headphones,Electronics,North,Consumer,2,0.05,152.0,92.0
+2025-07-21,10780,Water Bottle,Home,North,Corporate,2,0.15,42.5,24.5
+2025-06-12,10781,Keyboard,Electronics,West,Corporate,4,0.1,234.0,134.0
+2025-12-22,10782,Headphones,Electronics,South,Corporate,4,0,320,200
+2025-11-27,10783,Backpack,Accessories,South,Student,1,0.1,49.5,27.5
+2025-04-25,10784,Office Chair,Furniture,East,Student,5,0.1,810.0,535.0
+2025-02-28,10785,Desk,Furniture,North,Consumer,2,0.15,374.0,254.0
+2025-09-24,10786,Laptop,Electronics,East,Consumer,5,0.15,2762.5,2312.5
+2025-03-23,10787,Smartphone,Electronics,South,Consumer,1,0,420,350
+2025-03-23,10788,Headphones,Electronics,South,Consumer,2,0.1,144.0,84.0
+2025-02-07,10789,Laptop,Electronics,South,Corporate,1,0,650,560
+2025-09-11,10790,Backpack,Accessories,East,Corporate,1,0.1,49.5,27.5
+2025-06-03,10791,Coffee Maker,Home,East,Consumer,3,0,360,234
+2025-02-23,10792,Desk,Furniture,East,Consumer,1,0,220,160
+2025-09-05,10793,Backpack,Accessories,South,Student,3,0.15,140.25,74.25
+2025-03-13,10794,Water Bottle,Home,East,Student,1,0.15,21.25,12.25
+2025-05-26,10795,Laptop,Electronics,West,Consumer,2,0,1300,1120
+2025-03-26,10796,Smartphone,Electronics,West,Corporate,5,0.05,1995.0,1645.0
+2025-02-19,10797,Office Chair,Furniture,West,Consumer,5,0.15,765.0,490.0
+2025-10-04,10798,Laptop,Electronics,West,Consumer,2,0.05,1235.0,1055.0
+2025-07-24,10799,Desk,Furniture,North,Consumer,5,0.1,990.0,690.0
+2025-04-07,10800,Office Chair,Furniture,West,Student,1,0.1,162.0,107.0
+2025-04-22,10801,Office Chair,Furniture,East,Consumer,2,0.1,324.0,214.0
+2025-04-25,10802,Headphones,Electronics,East,Student,1,0.15,68.0,38.0
+2025-06-02,10803,Desk,Furniture,East,Consumer,4,0.1,792.0,552.0
+2025-06-05,10804,Desk,Furniture,South,Student,1,0.05,209.0,149.0
+2025-01-11,10805,Office Chair,Furniture,North,Student,4,0.05,684.0,464.0
+2025-11-17,10806,Water Bottle,Home,East,Consumer,3,0.15,63.75,36.75
+2025-10-14,10807,Smartphone,Electronics,West,Consumer,1,0.15,357.0,287.0
+2025-04-11,10808,Desk,Furniture,West,Student,5,0.15,935.0,635.0
+2025-09-25,10809,Running Shoes,Sports,East,Student,3,0.15,242.25,137.25
+2025-08-21,10810,Laptop,Electronics,East,Consumer,1,0,650,560
+2025-03-15,10811,Laptop,Electronics,North,Corporate,5,0,3250,2800
+2025-07-05,10812,Smartphone,Electronics,West,Student,3,0,1260,1050
+2025-01-25,10813,Smartphone,Electronics,South,Student,1,0.1,378.0,308.0
+2025-06-27,10814,Smartphone,Electronics,West,Consumer,1,0.05,399.0,329.0
+2025-07-23,10815,Office Chair,Furniture,East,Corporate,2,0.15,306.0,196.0
+2025-08-03,10816,Smartphone,Electronics,East,Student,2,0,840,700
+2025-04-20,10817,Running Shoes,Sports,East,Corporate,4,0.05,361.0,221.0
+2025-12-24,10818,Running Shoes,Sports,South,Corporate,2,0.05,180.5,110.5
+2025-06-01,10819,Smartphone,Electronics,East,Student,5,0.05,1995.0,1645.0
+2025-10-11,10820,Coffee Maker,Home,South,Student,2,0.1,216.0,132.0
+2025-11-02,10821,Backpack,Accessories,North,Consumer,2,0.15,93.5,49.5
+2025-01-20,10822,Keyboard,Electronics,North,Consumer,3,0.1,175.5,100.5
+2025-06-12,10823,Backpack,Accessories,East,Corporate,2,0.1,99.0,55.0
+2025-07-10,10824,Keyboard,Electronics,North,Consumer,3,0.15,165.75,90.75
+2025-11-27,10825,Laptop,Electronics,North,Student,4,0.05,2470.0,2110.0
+2025-05-17,10826,Headphones,Electronics,East,Corporate,2,0.1,144.0,84.0
+2025-03-18,10827,Running Shoes,Sports,East,Student,3,0.05,270.75,165.75
+2025-03-25,10828,Laptop,Electronics,South,Student,3,0.1,1755.0,1485.0
+2025-09-11,10829,Water Bottle,Home,West,Corporate,1,0.15,21.25,12.25
+2025-06-03,10830,Office Chair,Furniture,North,Consumer,3,0.05,513.0,348.0
+2025-01-12,10831,Backpack,Accessories,North,Student,1,0.05,52.25,30.25
+2025-12-07,10832,Smartphone,Electronics,West,Student,4,0,1680,1400
+2025-08-10,10833,Running Shoes,Sports,West,Corporate,3,0.15,242.25,137.25
+2025-12-19,10834,Backpack,Accessories,North,Student,3,0.1,148.5,82.5
+2025-02-15,10835,Keyboard,Electronics,West,Consumer,5,0.15,276.25,151.25
+2025-04-18,10836,Office Chair,Furniture,East,Student,2,0.1,324.0,214.0
+2025-01-19,10837,Smartphone,Electronics,West,Consumer,5,0.15,1785.0,1435.0
+2025-02-17,10838,Headphones,Electronics,East,Student,4,0.05,304.0,184.0
+2025-04-08,10839,Backpack,Accessories,East,Student,1,0,55,33
+2025-07-14,10840,Running Shoes,Sports,South,Corporate,2,0,190,120
+2025-09-16,10841,Desk,Furniture,North,Student,3,0.05,627.0,447.0
+2025-07-06,10842,Headphones,Electronics,North,Student,5,0.05,380.0,230.0
+2025-10-02,10843,Water Bottle,Home,North,Consumer,1,0.1,22.5,13.5
+2025-09-17,10844,Water Bottle,Home,West,Consumer,1,0.05,23.75,14.75
+2025-03-21,10845,Water Bottle,Home,West,Consumer,2,0.05,47.5,29.5
+2025-10-20,10846,Running Shoes,Sports,East,Consumer,2,0.1,171.0,101.0
+2025-09-02,10847,Running Shoes,Sports,North,Consumer,2,0.15,161.5,91.5
+2025-12-18,10848,Backpack,Accessories,East,Consumer,2,0.05,104.5,60.5
+2025-04-28,10849,Water Bottle,Home,South,Student,2,0.05,47.5,29.5
+2025-12-09,10850,Smartphone,Electronics,West,Student,4,0.05,1596.0,1316.0
+2025-01-28,10851,Laptop,Electronics,North,Consumer,4,0.15,2210.0,1850.0
+2025-03-15,10852,Water Bottle,Home,South,Student,4,0.1,90.0,54.0
+2025-06-25,10853,Office Chair,Furniture,South,Consumer,5,0.15,765.0,490.0
+2025-07-20,10854,Office Chair,Furniture,West,Corporate,2,0.1,324.0,214.0
+2025-11-15,10855,Desk,Furniture,North,Consumer,2,0.05,418.0,298.0
+2025-06-17,10856,Office Chair,Furniture,East,Consumer,5,0,900,625
+2025-08-16,10857,Running Shoes,Sports,East,Corporate,4,0.15,323.0,183.0
+2025-08-17,10858,Water Bottle,Home,South,Consumer,2,0.05,47.5,29.5
+2025-12-03,10859,Smartphone,Electronics,West,Consumer,3,0.15,1071.0,861.0
+2025-06-23,10860,Backpack,Accessories,West,Student,4,0.1,198.0,110.0
+2025-10-02,10861,Headphones,Electronics,West,Corporate,4,0,320,200
+2025-07-06,10862,Water Bottle,Home,North,Student,4,0.1,90.0,54.0
+2025-11-26,10863,Headphones,Electronics,East,Student,3,0.15,204.0,114.0
+2025-06-18,10864,Keyboard,Electronics,West,Student,2,0.05,123.5,73.5
+2025-02-26,10865,Headphones,Electronics,North,Student,3,0.05,228.0,138.0
+2025-08-09,10866,Backpack,Accessories,East,Student,4,0.15,187.0,99.0
+2025-09-21,10867,Laptop,Electronics,West,Consumer,3,0.1,1755.0,1485.0
+2025-07-01,10868,Backpack,Accessories,East,Corporate,3,0.1,148.5,82.5
+2025-11-09,10869,Smartphone,Electronics,East,Corporate,3,0,1260,1050
+2025-12-01,10870,Coffee Maker,Home,North,Consumer,2,0.15,204.0,120.0
+2025-12-05,10871,Office Chair,Furniture,East,Consumer,1,0.05,171.0,116.0
+2025-07-04,10872,Office Chair,Furniture,North,Consumer,1,0.1,162.0,107.0
+2025-02-14,10873,Water Bottle,Home,South,Consumer,5,0.05,118.75,73.75
+2025-07-21,10874,Coffee Maker,Home,South,Student,4,0,480,312
+2025-01-02,10875,Headphones,Electronics,South,Consumer,3,0,240,150
+2025-06-04,10876,Laptop,Electronics,West,Consumer,1,0.05,617.5,527.5
+2025-04-22,10877,Smartphone,Electronics,South,Corporate,2,0.1,756.0,616.0
+2025-06-14,10878,Smartphone,Electronics,East,Corporate,4,0.15,1428.0,1148.0
+2025-01-06,10879,Office Chair,Furniture,South,Consumer,4,0.05,684.0,464.0
+2025-08-26,10880,Backpack,Accessories,West,Student,1,0,55,33
+2025-08-01,10881,Keyboard,Electronics,East,Student,1,0.15,55.25,30.25
+2025-03-26,10882,Running Shoes,Sports,South,Corporate,5,0,475,300
+2025-03-17,10883,Headphones,Electronics,North,Corporate,4,0,320,200
+2025-10-24,10884,Running Shoes,Sports,West,Corporate,2,0.15,161.5,91.5
+2025-10-11,10885,Coffee Maker,Home,West,Consumer,5,0.05,570.0,360.0
+2025-11-19,10886,Desk,Furniture,East,Corporate,2,0,440,320
+2025-10-06,10887,Water Bottle,Home,West,Corporate,3,0.1,67.5,40.5
+2025-01-14,10888,Smartphone,Electronics,North,Student,4,0.05,1596.0,1316.0
+2025-10-23,10889,Running Shoes,Sports,North,Consumer,3,0.15,242.25,137.25
+2025-02-09,10890,Keyboard,Electronics,North,Student,2,0.15,110.5,60.5
+2025-12-03,10891,Running Shoes,Sports,West,Student,4,0.1,342.0,202.0
+2025-01-27,10892,Backpack,Accessories,East,Consumer,1,0.15,46.75,24.75
+2025-05-07,10893,Smartphone,Electronics,West,Student,3,0.1,1134.0,924.0
+2025-11-13,10894,Desk,Furniture,West,Consumer,4,0.1,792.0,552.0
+2025-11-02,10895,Laptop,Electronics,South,Corporate,2,0.1,1170.0,990.0
+2025-05-15,10896,Running Shoes,Sports,West,Consumer,2,0,190,120
+2025-01-15,10897,Smartphone,Electronics,West,Student,1,0.05,399.0,329.0
+2025-06-05,10898,Smartphone,Electronics,North,Student,3,0.05,1197.0,987.0
+2025-05-06,10899,Headphones,Electronics,South,Consumer,5,0.1,360.0,210.0
+2025-05-02,10900,Coffee Maker,Home,South,Consumer,2,0.1,216.0,132.0
+2025-02-18,10901,Keyboard,Electronics,West,Consumer,3,0.15,165.75,90.75
+2025-08-22,10902,Smartphone,Electronics,North,Student,4,0.1,1512.0,1232.0
+2025-11-16,10903,Running Shoes,Sports,South,Corporate,2,0.15,161.5,91.5
+2025-11-18,10904,Headphones,Electronics,East,Corporate,5,0,400,250
+2025-08-16,10905,Headphones,Electronics,East,Student,2,0.15,136.0,76.0
+2025-09-25,10906,Backpack,Accessories,East,Consumer,1,0.15,46.75,24.75
+2025-06-04,10907,Backpack,Accessories,South,Corporate,1,0.15,46.75,24.75
+2025-06-19,10908,Keyboard,Electronics,South,Corporate,3,0.15,165.75,90.75
+2025-04-04,10909,Laptop,Electronics,East,Corporate,3,0.15,1657.5,1387.5
+2025-11-16,10910,Backpack,Accessories,South,Student,5,0.1,247.5,137.5
+2025-04-10,10911,Headphones,Electronics,East,Student,3,0.05,228.0,138.0
+2025-02-01,10912,Office Chair,Furniture,South,Student,5,0.15,765.0,490.0
+2025-09-25,10913,Smartphone,Electronics,South,Student,2,0,840,700
+2025-02-22,10914,Smartphone,Electronics,North,Corporate,3,0.05,1197.0,987.0
+2025-02-11,10915,Laptop,Electronics,North,Student,4,0.1,2340.0,1980.0
+2025-12-01,10916,Running Shoes,Sports,South,Consumer,3,0.05,270.75,165.75
+2025-04-09,10917,Office Chair,Furniture,East,Student,1,0,180,125
+2025-12-03,10918,Running Shoes,Sports,West,Consumer,4,0,380,240
+2025-03-12,10919,Desk,Furniture,North,Consumer,5,0.15,935.0,635.0
+2025-10-06,10920,Laptop,Electronics,East,Student,4,0.15,2210.0,1850.0
+2025-03-12,10921,Backpack,Accessories,East,Student,5,0.1,247.5,137.5
+2025-03-05,10922,Headphones,Electronics,North,Student,2,0.05,152.0,92.0
+2025-05-18,10923,Smartphone,Electronics,West,Corporate,2,0,840,700
+2025-01-08,10924,Coffee Maker,Home,West,Consumer,5,0,600,390
+2025-04-08,10925,Office Chair,Furniture,North,Corporate,1,0.1,162.0,107.0
+2025-07-16,10926,Keyboard,Electronics,North,Consumer,4,0.1,234.0,134.0
+2025-09-02,10927,Laptop,Electronics,South,Consumer,4,0.05,2470.0,2110.0
+2025-02-25,10928,Smartphone,Electronics,North,Corporate,3,0.1,1134.0,924.0
+2025-05-17,10929,Smartphone,Electronics,West,Consumer,4,0,1680,1400
+2025-05-11,10930,Headphones,Electronics,North,Student,2,0.15,136.0,76.0
+2025-03-16,10931,Water Bottle,Home,North,Student,4,0,100,64
+2025-05-11,10932,Headphones,Electronics,North,Consumer,1,0,80,50
+2025-09-06,10933,Water Bottle,Home,South,Student,2,0.15,42.5,24.5
+2025-05-03,10934,Office Chair,Furniture,South,Corporate,4,0.15,612.0,392.0
+2025-11-04,10935,Laptop,Electronics,South,Corporate,2,0.15,1105.0,925.0
+2025-11-12,10936,Smartphone,Electronics,East,Consumer,5,0.1,1890.0,1540.0
+2025-04-13,10937,Desk,Furniture,West,Student,3,0,660,480
+2025-03-03,10938,Running Shoes,Sports,North,Student,1,0,95,60
+2025-11-13,10939,Office Chair,Furniture,West,Corporate,3,0,540,375
+2025-11-19,10940,Office Chair,Furniture,West,Corporate,1,0.15,153.0,98.0
+2025-08-05,10941,Smartphone,Electronics,North,Corporate,5,0.05,1995.0,1645.0
+2025-11-23,10942,Running Shoes,Sports,South,Student,2,0,190,120
+2025-02-08,10943,Laptop,Electronics,North,Consumer,1,0.1,585.0,495.0
+2025-06-23,10944,Keyboard,Electronics,East,Corporate,3,0.05,185.25,110.25
+2025-08-06,10945,Desk,Furniture,North,Consumer,2,0.15,374.0,254.0
+2025-12-28,10946,Smartphone,Electronics,South,Student,5,0.15,1785.0,1435.0
+2025-12-04,10947,Headphones,Electronics,West,Consumer,3,0,240,150
+2025-03-28,10948,Office Chair,Furniture,East,Consumer,1,0,180,125
+2025-06-21,10949,Desk,Furniture,South,Corporate,5,0.15,935.0,635.0
+2025-08-05,10950,Water Bottle,Home,East,Corporate,2,0.1,45.0,27.0
+2025-10-20,10951,Water Bottle,Home,East,Student,5,0.05,118.75,73.75
+2025-09-14,10952,Water Bottle,Home,West,Student,2,0,50,32
+2025-01-09,10953,Keyboard,Electronics,North,Student,2,0.1,117.0,67.0
+2025-09-08,10954,Coffee Maker,Home,West,Student,3,0.15,306.0,180.0
+2025-07-27,10955,Desk,Furniture,East,Corporate,3,0,660,480
+2025-12-28,10956,Backpack,Accessories,East,Student,2,0.15,93.5,49.5
+2025-06-25,10957,Desk,Furniture,East,Student,4,0,880,640
+2025-07-21,10958,Office Chair,Furniture,East,Student,2,0.1,324.0,214.0
+2025-09-11,10959,Laptop,Electronics,East,Corporate,3,0,1950,1680
+2025-10-26,10960,Laptop,Electronics,South,Corporate,4,0.1,2340.0,1980.0
+2025-02-16,10961,Backpack,Accessories,North,Corporate,4,0.05,209.0,121.0
+2025-08-23,10962,Office Chair,Furniture,South,Corporate,3,0,540,375
+2025-05-05,10963,Running Shoes,Sports,East,Consumer,4,0.15,323.0,183.0
+2025-06-02,10964,Headphones,Electronics,South,Corporate,2,0.1,144.0,84.0
+2025-01-14,10965,Laptop,Electronics,South,Consumer,2,0.15,1105.0,925.0
+2025-02-09,10966,Backpack,Accessories,West,Student,5,0,275,165
+2025-05-13,10967,Running Shoes,Sports,West,Consumer,5,0,475,300
+2025-12-04,10968,Running Shoes,Sports,East,Corporate,1,0.1,85.5,50.5
+2025-10-07,10969,Headphones,Electronics,North,Student,1,0.05,76.0,46.0
+2025-04-04,10970,Keyboard,Electronics,South,Student,5,0.1,292.5,167.5
+2025-08-04,10971,Office Chair,Furniture,North,Student,2,0.1,324.0,214.0
+2025-11-17,10972,Backpack,Accessories,West,Consumer,5,0,275,165
+2025-08-14,10973,Office Chair,Furniture,East,Consumer,2,0.1,324.0,214.0
+2025-06-08,10974,Office Chair,Furniture,West,Consumer,1,0.15,153.0,98.0
+2025-04-21,10975,Backpack,Accessories,North,Student,5,0.15,233.75,123.75
+2025-05-25,10976,Water Bottle,Home,West,Corporate,3,0.15,63.75,36.75
+2025-11-15,10977,Laptop,Electronics,South,Student,1,0.15,552.5,462.5
+2025-10-18,10978,Keyboard,Electronics,West,Consumer,2,0.15,110.5,60.5
+2025-12-03,10979,Smartphone,Electronics,East,Corporate,3,0.15,1071.0,861.0
+2025-02-03,10980,Office Chair,Furniture,South,Corporate,1,0,180,125
+2025-07-10,10981,Laptop,Electronics,East,Student,4,0.15,2210.0,1850.0
+2025-02-04,10982,Backpack,Accessories,East,Corporate,2,0.15,93.5,49.5
+2025-04-12,10983,Water Bottle,Home,East,Student,2,0.15,42.5,24.5
+2025-10-10,10984,Keyboard,Electronics,North,Student,5,0.1,292.5,167.5
+2025-06-05,10985,Backpack,Accessories,East,Student,1,0.1,49.5,27.5
+2025-03-01,10986,Smartphone,Electronics,East,Consumer,3,0.15,1071.0,861.0
+2025-03-22,10987,Running Shoes,Sports,West,Corporate,1,0.05,90.25,55.25
+2025-04-26,10988,Running Shoes,Sports,West,Consumer,3,0.05,270.75,165.75
+2025-01-08,10989,Backpack,Accessories,East,Student,1,0.15,46.75,24.75
+2025-08-26,10990,Running Shoes,Sports,South,Student,1,0.15,80.75,45.75
+2025-11-23,10991,Headphones,Electronics,South,Corporate,1,0.05,76.0,46.0
+2025-12-22,10992,Water Bottle,Home,East,Corporate,2,0.05,47.5,29.5
+2025-03-24,10993,Water Bottle,Home,North,Consumer,5,0.15,106.25,61.25
+2025-05-18,10994,Desk,Furniture,South,Student,3,0.05,627.0,447.0
+2025-10-25,10995,Coffee Maker,Home,East,Corporate,3,0.05,342.0,216.0
+2025-03-21,10996,Coffee Maker,Home,North,Consumer,5,0,600,390
+2025-01-09,10997,Keyboard,Electronics,North,Consumer,5,0.05,308.75,183.75
+2025-01-15,10998,Water Bottle,Home,North,Student,1,0.05,23.75,14.75
+2025-04-07,10999,Coffee Maker,Home,East,Student,5,0.05,570.0,360.0
+2025-01-11,11000,Backpack,Accessories,East,Consumer,5,0.05,261.25,151.25
